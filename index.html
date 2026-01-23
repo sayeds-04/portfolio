@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abu Sayed Ruman | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header id="header">
+    <div class="container">
+      <nav>
+        <h1 class="logo">Ruman<span>.</span></h1>
+        <button id="theme-toggle" class="theme-btn">🌙</button>
+        <ul id="sidemenu">
+          <li><a href="#header">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#portfolio">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <i class="fas fa-times" onclick="closemenu()"></i>
+        </ul>
+        <i class="fas fa-bars" onclick="openmenu()"></i>
+      </nav>
+      <div class="header-text">
+        <p>Learner & Service Provider</p>
+        <h1>Hi, I'm <span>Abu Sayed Ruman</span><br />from Bangladesh</h1>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <div class="container">
+      <div class="row">
+        <div class="about-col-1">
+          <img src="images/profile.png" alt="Profile Image" />
+        </div>
+        <div class="about-col-2">
+          <h2 class="sub-title">About Me</h2>
+          <p>
+            I am Abu Sayed Ruman, a passionate learner and service provider with
+            a strong interest in programming and problem solving. I am
+            continuously learning new technologies and improving my skills to
+            build efficient and meaningful software solutions.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="sub-title">Skills</h2>
+      <div class="skills-list">
+        <div><i class="fas fa-code"></i><h3>C</h3></div>
+        <div><i class="fas fa-code"></i><h3>C++</h3></div>
+        <div><i class="fab fa-java"></i><h3>Java</h3></div>
+        <div><i class="fab fa-python"></i><h3>Python</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio / Projects -->
+  <section id="portfolio">
+    <div class="container">
+      <h2 class="sub-title">Projects</h2>
+      <p style="margin-top: 10px;">
+        I am currently learning and working on improving my skills. Projects
+        will be added soon.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="row">
+        <div class="contact-left">
+          <h2 class="sub-title">Contact Me</h2>
+          <p><a href="mailto:sayed04abu@gmail.com" style="color: inherit; text-decoration: none;">
+            <i class="fas fa-envelope"></i> sayed04abu@gmail.com</a></p>
+          <p><a href="tel:+8801871761252" style="color: inherit; text-decoration: none;"><i class="fas fa-phone-alt"></i> +8801871761252</a></p>
+          <div class="social-icons">
+            <a href="https://www.linkedin.com/in/sayed04" class="linkedin" target="_blank">
+              <i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/sayeds-04" class="github" target="_blank">
+              <i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/rumans_04" class="instagram" target="_blank">
+              <i class="fab fa-instagram"></i></a>
+            <a href="mailto:sayed04abu@gmail.com" class="email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <div class="contact-right">
+          <form>
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea rows="6" placeholder="Your Message"></textarea>
+            <button type="submit" class="btn">Send</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Abu Sayed Ruman. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
